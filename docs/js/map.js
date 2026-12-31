@@ -106,14 +106,17 @@
     const markers = [...section.querySelectorAll(".map-marker")];
     const regions = [...section.querySelectorAll(".ml-region")];
 
-    function wire(el, { scrollList } = {}) {
+    // Hovering a marker names its cities in the readout, so the maps work with the list closed.
+    const readout = document.getElementById("map-readout");
+    const byKey = {};
+    fp.maps.forEach((m) => m.clusters.forEach((c) => { byKey[`${m.id}-${c.id}`] = c; }));
+
+    function wire(el) {
       const key = el.dataset.key;
       const on = () => {
         setActive(key, true);
-        if (scrollList) {
-          const li = section.querySelector(`.ml-region[data-key="${key}"]`);
-          li?.scrollIntoView({ block: "nearest", behavior: "smooth" });
-        }
+        const c = byKey[key];
+        if (readout && c) readout.textContent = `› ${c.label}: ${c.cities.join(" · ")}`;
       };
       const off = () => setActive(key, false);
       el.addEventListener("mouseenter", on);
@@ -122,7 +125,7 @@
       el.addEventListener("blur", off);
     }
 
-    markers.forEach((m) => wire(m, { scrollList: true }));
-    regions.forEach((r) => wire(r));
+    markers.forEach(wire);
+    regions.forEach(wire);
   });
 })();

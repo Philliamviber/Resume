@@ -22,11 +22,12 @@ I lead the global infrastructure team at **Tilray Brands**, a multinational, reg
 
 | Delivered | Underway |
 |---|---|
-| **10** acquired organizations integrated in 12 months | Phased consolidation of an acquired Azure/AWS estate, targeting a six-figure annual OPEX reduction |
-| **900+** employees moved onto unified identity (6 Entra tenant migrations) | Azure Virtual Desktop deployed as code (Bicep) |
+| **13** acquired organizations integrated since 2023, including BrewDog, Lyphe and HelloMD in 2026 | Phased consolidation of an acquired cloud environment, targeting a six-figure annual OPEX reduction |
+| OT business impact analysis based on NIST SP 800-53, covering the U.S. breweries (2026) | IT's GMP compliance work: system validation, ITGCs and RPO/RTO attestations for lab systems and one site's ERP |
+| **900+** employees moved onto unified identity (6 Entra tenant migrations) | Virtual desktop platform delivered as code |
 | **50+** SOX IT general controls run and maintained | |
-| **~⅔** of the virtual-machine estate retired, with a six-figure annual OPEX reduction | IT's GMP compliance work: system validation, ITGCs and RPO/RTO attestations for lab systems and one site's ERP |
-| Microsoft CAF program: governed Azure landing zones and a Meraki SD-WAN hub in Azure | |
+| **~⅔** of the virtual-machine estate retired, with a six-figure annual OPEX reduction | |
+| Cloud Adoption Framework (CAF) program: governed cloud landing zones | |
 | **160** staff moved remote in 48 hours (COVID-19) | |
 
 ---
@@ -37,15 +38,17 @@ A static, single-page GitHub Pages site with a dark "SOC console" look. One JSON
 
 | Section | What it shows |
 |---|---|
-| **Hero** | Positioning, a live status log, and an animated network canvas |
-| **Profile** | The four business problems I'm brought in to solve |
-| **By the numbers** | Delivered outcomes only, plus profile facts |
-| **Selected work** | Six case files (problem, constraints, role, team, decisions, outcome) with animated, illustrative diagrams and a delivered / underway / ongoing status on each |
-| **Leadership approach** | An interactive delivery loop showing who owns each step |
+| **Hero** | Positioning, a live status log, a ticker and a strip of delivered numbers |
+| **2026 in review** | The year's OT impact analysis, three integrations, and what is announced next |
+| **Selected work** | Six fold-open case files (problem, constraints, role, team, decisions, outcome) with animated, illustrative diagrams and an honest status on each |
+| **Integration portfolio** | A deal timeline and a compact brand wall |
+| **Experience** | A timeline rail plus fold-open roles, each with its brief and the business impact behind each win |
+| **Leadership** | The business problems I'm brought in to solve, and an interactive delivery loop showing who owns each step |
 | **Capabilities** | Five capability areas, a NIST CSF 2.0 practice map, a radar chart and the tooling stack |
 | **Career graph** | A BloodHound-style force-directed map of roles, outcomes, capabilities and credentials |
-| **Experience** | A timeline rail plus role cards with a hover-to-reveal business impact for each achievement |
 | **Credentials** | Credly-verified CISSP and CISM, what each one maps to in the work, and current direction |
+| **Engineering practice** | A deliberately small note on my personal repositories and the habits they enforce |
+| **Field footprint and travel** | City maps and a few photos from the road |
 | **Résumé** | [`resume.html`](docs/resume.html): an ATS-friendly, print-ready résumé built from the same facts, plus a PDF |
 
 All motion is generated in code (canvas and SVG), with no video files. It pauses when off-screen and turns off completely for visitors who set *prefers-reduced-motion*.
@@ -60,7 +63,7 @@ This is a security leader's site, so it holds itself to the same bar:
 - **No trackers, analytics or third-party fonts.** Inter and JetBrains Mono are self-hosted under the SIL OFL.
 - **Images are re-encoded without EXIF**, so no GPS, device or timestamp metadata is published. [`tools/check-site.py`](tools/check-site.py) enforces this in CI on every push and PR.
 - **No email or phone number** is published. Contact goes through LinkedIn.
-- **Case studies are generalized.** They contain no counterparties, run-rates, site names or architecture detail, and projected savings are labelled as targets, never as results.
+- **Case studies are generalized.** They say what was done and why it mattered, not how an employer's environment is built, what is unfinished in it or where it was weak. They contain no counterparties, run-rates, site names or architecture detail, and projected savings are labelled as targets, never as results.
 - **Private working notes** live in a git-ignored `private/` folder and are never committed.
 
 ---
@@ -101,12 +104,13 @@ Resume/
 └── docs/                      # GitHub Pages root
     ├── index.html             # single-page portfolio
     ├── resume.html            # print/ATS résumé  → Philip-Stiber-Resume.pdf
-    ├── css/                   # style.css (base) · motion.css (sections + motion) · fonts.css · resume.css
+    ├── css/                   # style.css (base) · motion.css (sections + motion) · layout.css (v4 layout, loads last) · fonts.css · resume.css
     ├── js/
     │   ├── main.js            # data loader, hero, numbers, experience, travel, nav
     │   ├── motion.js          # hero network, boot log, ticker, decrypt text, reveals
-    │   ├── sections.js        # problems, leadership loop, capabilities, CSF matrix, repos
+    │   ├── sections.js        # 2026 panel, problems, leadership loop, capabilities, CSF matrix, practice
     │   ├── cases.js           # case files + animated diagrams
+    │   ├── layout.js          # opens folded link targets, highlights the current nav item
     │   ├── graph.js · radar.js · estate.js · map.js
     ├── data/resume-data.json  # single source of truth for every section
     ├── fonts/                 # self-hosted variable fonts (OFL)

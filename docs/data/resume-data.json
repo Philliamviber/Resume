@@ -40,15 +40,10 @@
         "position": "35% 45%"
       }
     ],
-    "hook": "When two companies become one, the technology has to merge — secure, audited, and running by Monday morning. Then comes the harder part: simplifying what was inherited, controlling it, and making it cheaper to run.",
-    "summary": "I lead the global infrastructure team at Tilray Brands, a multinational, regulated enterprise that grows by acquisition. My team integrates what the business acquires, retires what it no longer needs, and runs more than 50 of the SOX IT general controls it is audited on. I set direction, challenge designs and weigh cost against risk; experienced engineers own the plans, the delivery and the playbooks. CISSP- and CISM-certified, with more than fifteen years of hands-on depth behind the decisions.",
+    "hook": "When two companies become one, the technology has to merge — secure, audited, and running by Monday morning. Then comes the harder part: simplifying what was inherited, controlling it, and keeping it running.",
+    "summary": "I lead the global infrastructure team at Tilray Brands, a multinational, regulated enterprise that grows by acquisition. My team integrates what the business acquires, retires what it no longer needs, and runs more than 50 of its SOX IT general controls. I set direction and weigh cost against risk; experienced engineers own the plans, the delivery and the playbooks.",
     "tagline": "Engineer's judgement, leader's scope — infrastructure, security and business outcomes in one operating model.",
     "rareStats": [
-      {
-        "figure": "CISSP + CISM",
-        "label": "architecture and program, both validated",
-        "note": "CISSP covers security architecture and engineering; CISM covers running the security program and managing its risk. My work spans both, and so do the credentials."
-      },
       {
         "figure": "US + CAN",
         "label": "authorized to work in both countries",
@@ -63,11 +58,6 @@
         "figure": "2 → 900+",
         "label": "users, small office to global enterprise",
         "note": "I've been the entire IT department for a small practice and led integration for a 900+-employee enterprise across two continents. The fundamentals scale; the operating model has to change."
-      },
-      {
-        "figure": "11 repos",
-        "label": "personal lab work, open to inspect",
-        "note": "Infrastructure as code, detection engineering and automation built on my own time, kept separate from employer delivery."
       }
     ],
     "positioning": "A technically grounded infrastructure leader who develops capable teams, directs secure enterprise transformation, and connects architecture, operational resilience and controls to measurable business value.",
@@ -80,7 +70,12 @@
     "bootLog": [
       {
         "key": "acquisitions",
-        "val": "10 integrated in 12 months",
+        "val": "13 integrated since 2023",
+        "status": "ok"
+      },
+      {
+        "key": "ot.impact_analysis",
+        "val": "U.S. breweries · NIST 800-53",
         "status": "ok"
       },
       {
@@ -95,21 +90,36 @@
       },
       {
         "key": "estate.vm",
-        "val": "~⅔ retired",
+        "val": "~2/3 retired",
         "status": "ok"
       },
       {
         "key": "cloud.consolidation",
         "val": "phased · underway",
         "status": "run"
-      },
-      {
-        "key": "avd.deploy",
-        "val": "as code (Bicep) · in delivery",
-        "status": "run"
       }
     ],
     "ticker": [
+      {
+        "k": "BREWDOG",
+        "v": "integrated",
+        "s": "ok"
+      },
+      {
+        "k": "LYPHE",
+        "v": "integrated",
+        "s": "ok"
+      },
+      {
+        "k": "HELLOMD",
+        "v": "integrated",
+        "s": "ok"
+      },
+      {
+        "k": "OT BIA",
+        "v": "NIST-based · U.S. breweries",
+        "s": "ok"
+      },
       {
         "k": "SOX ITGC",
         "v": "50+ controls operated",
@@ -117,17 +127,7 @@
       },
       {
         "k": "VM ESTATE",
-        "v": "~⅔ retired · six-figure annual OPEX saved",
-        "s": "ok"
-      },
-      {
-        "k": "ACQUISITIONS",
-        "v": "10 integrated in 12 months",
-        "s": "ok"
-      },
-      {
-        "k": "IDENTITY",
-        "v": "6 Entra tenants consolidated",
+        "v": "~2/3 retired · six-figure annual OPEX saved",
         "s": "ok"
       },
       {
@@ -137,18 +137,13 @@
       },
       {
         "k": "CLOUD",
-        "v": "multi-cloud consolidation underway",
+        "v": "consolidation underway",
         "s": "run"
       },
       {
         "k": "IaC",
-        "v": "Azure Virtual Desktop in Bicep",
+        "v": "virtual desktop delivered as code",
         "s": "run"
-      },
-      {
-        "k": "RESILIENCE",
-        "v": "cross-functional BIAs",
-        "s": "ok"
       },
       {
         "k": "GMP",
@@ -161,7 +156,79 @@
         "s": "ok"
       }
     ],
-    "statement": "When two companies become one, the technology has to merge — [[secure, audited, and running by Monday morning]]. Then comes the harder part: [[simplifying what was inherited, controlling it, and making it cheaper to run]]."
+    "statement": "When two companies become one, the technology has to merge — [[secure, audited, and running by Monday morning]]. Then comes the harder part: [[simplifying what was inherited, controlling it, and keeping it running]]."
+  },
+  "year": {
+    "title": "2026 in Review",
+    "intro": "Three more acquisitions integrated, and an operational technology impact analysis completed for our U.S. breweries.",
+    "feature": {
+      "status": "Delivered",
+      "statusKind": "done",
+      "tag": "U.S. program",
+      "title": "An OT business impact analysis across our U.S. breweries",
+      "body": "Through 2026 I worked across the business on a NIST-based impact analysis of operational technology (OT), the systems that run production, in our U.S. breweries. Recovery priorities now follow business impact rather than a server list. The findings stay internal; this page covers only the approach.",
+      "points": [
+        {
+          "k": "Scope",
+          "v": "U.S. breweries"
+        },
+        {
+          "k": "Basis",
+          "v": "NIST SP 800-53"
+        },
+        {
+          "k": "Result",
+          "v": "Recovery priorities set by business impact"
+        }
+      ],
+      "link": {
+        "href": "#case-ot-bia",
+        "label": "open the case file"
+      }
+    },
+    "integrations": {
+      "status": "Delivered",
+      "statusKind": "done",
+      "title": "Three acquisitions integrated",
+      "items": [
+        {
+          "name": "BrewDog",
+          "logo": "assets/brands/brewdog.png",
+          "what": "Craft brewer and brewpubs",
+          "where": "UK · U.S. · Australia"
+        },
+        {
+          "name": "Lyphe",
+          "what": "Digital clinic and pharmacy",
+          "where": "UK"
+        },
+        {
+          "name": "HelloMD",
+          "what": "Telehealth platform",
+          "where": "Canada"
+        }
+      ],
+      "note": "13 acquired organizations integrated since 2023."
+    },
+    "next": {
+      "status": "Announced",
+      "statusKind": "run",
+      "title": "Next: Carlsberg",
+      "items": [
+        {
+          "when": "Jan 1, 2027",
+          "text": "Tilray's exclusive U.S. brewing and commercial partnership with Carlsberg begins."
+        },
+        {
+          "when": "Q1 2027",
+          "text": "Expected close of Tilray's agreement to acquire Carlsberg's Canadian business, including the Waterloo and Laker brands. Signed December 2026, subject to regulatory approval."
+        }
+      ],
+      "source": {
+        "href": "https://ir.tilray.com/news-releases/news-release-details/tilray-brands-acquire-carlsbergs-canadian-business-becoming",
+        "label": "Tilray announcement"
+      }
+    }
   },
   "certifications": [
     {
@@ -195,111 +262,81 @@
       "location": "Bradenton, FL"
     }
   ],
-  "github": {
-    "profile": "https://github.com/Philliamviber",
-    "intro": "Personal lab work, kept separate from employer delivery: infrastructure as code, detection engineering and automation, built in the open and open to inspection.",
-    "groups": [
+  "practice": {
+    "intro": "Personal lab work, built on my own time and kept separate from employer delivery. The numbers come from the repositories themselves.",
+    "asOf": "December 2026",
+    "stats": [
       {
-        "name": "Security & Detection Engineering",
-        "repos": [
-          {
-            "name": "Sentinelmonitoring",
-            "lang": "KQL · Workbooks",
-            "url": "https://github.com/Philliamviber/Sentinelmonitoring",
-            "blurb": "Microsoft Sentinel workbooks built for intelligent, signal-rich SOC monitoring.",
-            "why": "Detection engineering and SIEM visualization — the analytics layer behind modern threat detection."
-          },
-          {
-            "name": "Blueteamthreathunting",
-            "lang": "KQL",
-            "url": "https://github.com/Philliamviber/Blueteamthreathunting",
-            "blurb": "Identity-centric threat-hunting tracker correlating Zero-Trust signals for privileged and VIP accounts.",
-            "why": "Proactive hunting for the identity attacks that drive the majority of breaches."
-          },
-          {
-            "name": "Sentineladvisor",
-            "lang": "HTML · KQL",
-            "url": "https://github.com/Philliamviber/Sentineladvisor",
-            "blurb": "Guided advisory for tuning and operationalizing Microsoft Sentinel.",
-            "why": "Turns a raw SIEM into well-tuned, actionable detections instead of alert noise."
-          },
-          {
-            "name": "Merakicorrelator",
-            "lang": "Python",
-            "url": "https://github.com/Philliamviber/Merakicorrelator",
-            "blurb": "Correlates Cisco Meraki network telemetry into security-relevant insight.",
-            "why": "Bridges network operations and security analytics — hands-on with the Meraki estate I ran at enterprise scale."
-          }
-        ]
+        "v": "50",
+        "l": "active repositories, most of them private"
       },
       {
-        "name": "Cloud & Infrastructure as Code",
-        "repos": [
-          {
-            "name": "azure-ad-landing-zone",
-            "lang": "Terraform · HCL",
-            "url": "https://github.com/Philliamviber/azure-ad-landing-zone",
-            "blurb": "A hardened Active Directory landing zone on Azure, as code: hub-and-spoke, dual DCs on Server 2025 Core, Azure Firewall Premium IDPS, Key Vault RBAC, and Sentinel wired in.",
-            "why": "Secure-by-design cloud infrastructure as repeatable IaC — infrastructure and security delivered in one artifact.",
-            "flagship": true
-          },
-          {
-            "name": "TeraformMultiregionAD",
-            "lang": "Terraform",
-            "url": "https://github.com/Philliamviber/TeraformMultiregionAD",
-            "blurb": "Multi-region Active Directory deployment expressed in Terraform.",
-            "why": "Resilient, DR-ready identity infrastructure as code — the continuity mindset, automated."
-          },
-          {
-            "name": "CiscoMerakiSDWanAutoVPNAzureGuidance",
-            "lang": "Guide",
-            "url": "https://github.com/Philliamviber/CiscoMerakiSDWanAutoVPNAzureGuidance",
-            "blurb": "Reference guidance for extending Cisco Meraki SD-WAN AutoVPN into Azure.",
-            "why": "Hybrid network architecture connecting branch sites to cloud — the exact pattern behind multi-site enterprises."
-          }
-        ]
+        "v": "43",
+        "l": "take changes to the main branch only by pull request"
       },
       {
-        "name": "Automation, DevSecOps & Enablement",
-        "repos": [
-          {
-            "name": "githubactionsguidance",
-            "lang": "CI/CD",
-            "url": "https://github.com/Philliamviber/githubactionsguidance",
-            "blurb": "Practical GitHub Actions CI/CD guidance and patterns.",
-            "why": "Pipeline automation and secure software delivery — DevSecOps fundamentals."
-          },
-          {
-            "name": "ClaudeDevSecOpseagents",
-            "lang": "HTML · Markdown",
-            "url": "https://github.com/Philliamviber/ClaudeDevSecOpseagents",
-            "blurb": "VS Code agent definitions and how-tos for DevSecOps workflows.",
-            "why": "Operationalizing AI assistants across a secure SDLC."
-          },
-          {
-            "name": "claudecheatsheets",
-            "lang": "Docs",
-            "url": "https://github.com/Philliamviber/claudecheatsheets",
-            "blurb": "Beginner-friendly guides for using Claude Code efficiently: token efficiency, engineer bots, and model routing.",
-            "why": "Team enablement and knowledge-sharing — multiplying other people's productivity."
-          },
-          {
-            "name": "tokenwatcher",
-            "lang": "C#",
-            "url": "https://github.com/Philliamviber/tokenwatcher",
-            "blurb": "A Diablo-style health-globe desktop overlay that tracks Claude Code token usage in real time.",
-            "why": "Range and a builder's curiosity — a native C# app, shipped for fun."
-          }
-        ]
+        "v": "32",
+        "l": "run automated checks"
+      },
+      {
+        "v": "22",
+        "l": "set up for automated dependency updates"
+      }
+    ],
+    "practices": [
+      {
+        "t": "Changes go through pull requests",
+        "b": "The main branch is locked, so every change leaves a record."
+      },
+      {
+        "t": "Code and dependencies are scanned",
+        "b": "Trivy and a workflow security scan check changes to this site."
+      },
+      {
+        "t": "Build steps are pinned",
+        "b": "Third-party actions are fixed to an exact version, not a moving tag."
+      },
+      {
+        "t": "Privacy is checked before publishing",
+        "b": "A script flags photo location data, email addresses and private notes."
+      }
+    ],
+    "shot": {
+      "src": "assets/practice/repo-checks.webp",
+      "width": 1200,
+      "height": 664,
+      "alt": "GitHub Actions run list for this site's repository, showing passing CodeQL and OpenSSF Scorecard runs",
+      "caption": "Scheduled security checks on this site's public repository, November 2026"
+    },
+    "links": [
+      {
+        "label": "azure-ad-landing-zone",
+        "url": "https://github.com/Philliamviber/azure-ad-landing-zone"
+      },
+      {
+        "label": "Sentinelmonitoring",
+        "url": "https://github.com/Philliamviber/Sentinelmonitoring"
+      },
+      {
+        "label": "Blueteamthreathunting",
+        "url": "https://github.com/Philliamviber/Blueteamthreathunting"
+      },
+      {
+        "label": "full profile",
+        "url": "https://github.com/Philliamviber"
       }
     ]
   },
   "estate": {
-    "intro": "The brand portfolio behind the résumé. As Tilray Brands grew into a global beverage-alcohol and CPG enterprise, I led the infrastructure and M&A integration that brings each acquisition onto one secure, governed platform. Brands acquired 2023–2026.",
+    "intro": "The brands behind the integrations. As Tilray Brands grew into a global beverage and consumer-goods enterprise, I led the infrastructure and M&A integration that brings each acquisition onto one secure, governed platform.",
     "summary": [
       {
         "value": "#4",
-        "label": "Largest U.S. craft brewer"
+        "label": "U.S. craft brewer"
+      },
+      {
+        "value": "#1",
+        "label": "UK craft beer supplier"
       },
       {
         "value": "20+",
@@ -310,16 +347,8 @@
         "label": "Brands on one platform"
       },
       {
-        "value": "900+",
-        "label": "Employees onboarded"
-      },
-      {
         "value": "20+",
         "label": "Countries of operation"
-      },
-      {
-        "value": "2",
-        "label": "Continents, one platform"
       }
     ],
     "brands": [
@@ -401,22 +430,51 @@
       },
       {
         "name": "BrewDog",
-        "logo": "assets/brands/brewdog.png",
-        "badge": "acquired 2026"
+        "logo": "assets/brands/brewdog.png"
       }
     ],
     "transitions": [
       {
-        "partner": "Anheuser-Busch · 2023",
-        "text": "Led the infrastructure and network integration for the acquisition of eight craft brands from Anheuser-Busch: system and network cutovers delivered on a 90-day clock."
+        "year": "2023",
+        "partner": "Anheuser-Busch",
+        "text": "Eight craft brands, with system and network cutovers on a 90-day clock.",
+        "status": "Integrated",
+        "statusKind": "done"
       },
       {
-        "partner": "Molson Coors · 2024",
-        "text": "Led the post-acquisition infrastructure transition for four craft brands acquired from Molson Coors: identity, email and network consolidated onto one governed platform."
+        "year": "2024",
+        "partner": "Molson Coors",
+        "text": "Four craft brands. Identity, email and network brought onto one platform.",
+        "status": "Integrated",
+        "statusKind": "done"
       },
       {
-        "partner": "BrewDog · 2026",
-        "text": "Tilray acquired the BrewDog brand with its UK brewery and brewpubs, plus U.S. and Australian assets, in 2026."
+        "year": "2026",
+        "partner": "BrewDog",
+        "text": "The brand, its UK brewery and brewpubs, plus U.S. and Australian assets.",
+        "status": "Integrated",
+        "statusKind": "done"
+      },
+      {
+        "year": "2026",
+        "partner": "Lyphe",
+        "text": "UK digital clinic and pharmacy.",
+        "status": "Integrated",
+        "statusKind": "done"
+      },
+      {
+        "year": "2026",
+        "partner": "HelloMD",
+        "text": "Canadian telehealth platform.",
+        "status": "Integrated",
+        "statusKind": "done"
+      },
+      {
+        "year": "2027",
+        "partner": "Carlsberg Canada",
+        "text": "Includes Waterloo and Laker. Expected to close in Q1, subject to approval.",
+        "status": "Announced",
+        "statusKind": "run"
       }
     ]
   },
@@ -505,8 +563,8 @@
   },
   "impact": [
     {
-      "value": 10,
-      "label": "organizations integrated in 12 months"
+      "value": 13,
+      "label": "acquired organizations integrated since 2023"
     },
     {
       "value": 900,
@@ -519,7 +577,7 @@
       "label": "SOX IT general controls operated"
     },
     {
-      "display": "~⅔",
+      "display": "~2/3",
       "label": "of the VM estate retired"
     },
     {
@@ -547,23 +605,23 @@
         "grc",
         "cloud"
       ],
-      "summary": "Lead a distributed infrastructure team of 6–10 (a blend of full-time engineers and cloud consultants) supporting production facilities, brew pubs and offices across North America and Europe, inside an enterprise portfolio of 100+ active projects. Own the infrastructure SOX ITGC portfolio, direct acquisition-integration and cloud-consolidation strategy, spearhead IT's GMP compliance work, and help connect business continuity with technical recovery.",
+      "summary": "Lead a distributed infrastructure team of 6–10 (full-time engineers and cloud consultants) supporting production facilities, brew pubs and offices across North America and Europe, inside an enterprise portfolio of 100+ active projects.",
       "brief": {
-        "headline": "Integrated 10 acquisitions in 12 months, then turned to simplifying, controlling and reducing the cost of what was inherited.",
+        "headline": "Integrated 13 acquired organizations, assessed the operational technology in our U.S. breweries, and cut the cost of what was inherited.",
         "situation": "A multinational, regulated enterprise growing by acquisition, inheriting overlapping networks, identities, clouds and platforms across 65+ sites in North America and Europe.",
-        "action": "Lead a 6–10-person team of engineers and cloud consultants who own migration plans, delivery and playbooks, while I set direction, challenge designs and prioritize through sprint planning. We integrated acquired organizations onto one governed identity and network platform and retired legacy estate. I run 50+ SOX ITGCs, lead IT's GMP compliance work, and am developing a phased consolidation strategy for an acquired multi-cloud environment.",
-        "outcome": "10 organizations integrated in 12 months · 900+ employees on unified identity · 4 facilities taken over in 90 days · VM estate reduced by ~⅔ · six-figure annual OPEX reduction from legacy retirement · cloud consolidation underway, targeting a further six-figure annual OPEX reduction.",
+        "action": "Lead a 6–10-person team of engineers and cloud consultants who own migration plans, delivery and playbooks, while I set direction, challenge designs and prioritize through sprint planning. We integrated acquired organizations onto one governed platform and retired legacy estate. I run 50+ SOX ITGCs, lead IT's GMP compliance work, worked on the OT impact analysis of our U.S. breweries, and direct the phased consolidation of an acquired cloud environment.",
+        "outcome": "13 organizations integrated since 2023, 10 of them in 12 months · U.S. breweries assessed in a NIST-based OT impact analysis · 900+ employees on unified identity · VM estate reduced by ~⅔ · six-figure annual OPEX reduction from legacy retirement · cloud consolidation underway, targeting a further six-figure annual reduction.",
         "metrics": [
           {
-            "value": "10",
-            "label": "acquisitions in 12 mo"
+            "value": "13",
+            "label": "acquisitions integrated"
           },
           {
             "value": "50+",
             "label": "SOX ITGCs operated"
           },
           {
-            "value": "~⅔",
+            "value": "~2/3",
             "label": "VM estate retired"
           },
           {
@@ -572,12 +630,10 @@
           }
         ],
         "stack": [
-          "Microsoft Entra ID",
-          "Azure & AWS",
-          "Azure landing zones (CAF)",
-          "Bicep (AVD)",
-          "Cisco Meraki",
-          "BGP",
+          "M&A integration",
+          "Identity consolidation",
+          "Cloud landing zones (CAF)",
+          "Infrastructure as code",
           "SOX ITGC",
           "GMP system validation",
           "NIST SP 800-53 / 800-82"
@@ -585,8 +641,12 @@
       },
       "achievements": [
         {
-          "text": "Led infrastructure integration for 10 acquired organizations within 12 months, including full system and network takeovers of 4 production facilities from AB InBev in 90 days and 6 Molson Coors transitions in 60 days, contributing to Tilray Beverages' growth into the #4 U.S. craft brewer.",
-          "impact": "Each integration completed on schedule let the business consolidate operations sooner and reduce its dependence on sellers' transition services."
+          "text": "Led infrastructure integration for 13 acquired organizations since 2023: 10 within 12 months, including full system and network takeovers of 4 production facilities from AB InBev in 90 days and 6 Molson Coors transitions in 60 days, then BrewDog, Lyphe and HelloMD in 2026.",
+          "impact": "Each integration completed on schedule let the business consolidate operations sooner and reduce its dependence on sellers' transition services, contributing to Tilray Beverages' growth into the #4 U.S. craft brewer."
+        },
+        {
+          "text": "Worked across the business through 2026 on a NIST-based business impact analysis (BIA) of operational technology in our U.S. breweries. Support business-continuity and disaster-recovery planning, using NIST SP 800-53 and SP 800-82 to frame risk.",
+          "impact": "Recovery priorities follow business impact rather than a server list."
         },
         {
           "text": "Completed 6 Microsoft Entra tenant-to-tenant migrations, bringing 900+ employees and their data onto one governed identity platform.",
@@ -601,15 +661,11 @@
           "impact": "Recurring savings every year, and a smaller estate that leaves less to patch, secure and audit."
         },
         {
-          "text": "Led a Microsoft Cloud Adoption Framework (CAF) program establishing governed Azure landing zones, including a zone-redundant Cisco Meraki SD-WAN hub in Azure connecting sites to the cloud. Now developing a phased consolidation strategy for an acquired Azure/AWS environment (enduring landing zone, BGP cutovers, staged transitions), targeting a substantial six-figure annual OPEX reduction. Underway.",
+          "text": "Led a Cloud Adoption Framework (CAF) program establishing governed cloud landing zones. Now directing the phased consolidation of an acquired cloud environment, targeting a six-figure annual OPEX reduction.",
           "impact": "A governed cloud foundation that acquisitions can land in, with savings measured against today's run rate."
         },
         {
-          "text": "Brought business stakeholders together to run business impact analyses. Serve in the core leadership group convened where business continuity and technical disaster recovery intersect, using NIST SP 800-53 and SP 800-82 to frame risk and measure progress.",
-          "impact": "Recovery priorities grounded in business impact, with a shared framework for measuring progress."
-        },
-        {
-          "text": "Lead a distributed team of 6–10 engineers, architects and cloud consultants who own migration plans, execution and playbooks: ERP, network and tenant migrations, AWS-to-Azure application moves and Azure App Service ecommerce integrations. My team owns and controls the organization's infrastructure as code (including an Azure Virtual Desktop build in Bicep), delivered jointly with network engineering, information security and cloud architecture. I balance sprint capacity against a 100+-project enterprise portfolio.",
+          "text": "Lead a distributed team of 6–10 engineers, architects and cloud consultants who own the plans, execution and playbooks for ERP, network, tenant and application migrations. My team owns the organization's infrastructure as code, delivered jointly with network engineering, information security and cloud architecture. I balance sprint capacity against a 100+-project enterprise portfolio.",
           "impact": "Delivery capacity that flexes with consultants without depending on any one person, and a cross-functional IaC practice where changes are reviewed, reproducible and auditable."
         }
       ]
@@ -631,7 +687,7 @@
       "summary": "Matured the security program of a professional services firm and rebuilt its core identity and network estate.",
       "brief": {
         "headline": "Moved 160 staff fully remote in 48 hours and rebuilt the firm's identity, network, and security estate.",
-        "situation": "A professional-services firm running aging, end-of-life infrastructure with limited security maturity — then forced into an overnight remote-work pivot by the COVID-19 pandemic.",
+        "situation": "A professional-services firm running aging, end-of-life infrastructure, then forced into an overnight remote-work pivot by the COVID-19 pandemic.",
         "action": "Matured the security program to CIS benchmarks (segmentation, application whitelisting, firm-wide Palo Alto NGFW, cloud IAM), stood up proactive security operations (threat hunting, incident response, patch cycles), and architected a greenfield Active Directory + O365 environment — co-authoring the COVID-19 technical strategy with the COO.",
         "outcome": "160 employees productive remotely within 48 hours · 300 endpoints and 50 servers reimaged across three 48-hour windows · a hardened security posture that protected client confidentiality and uninterrupted billing.",
         "metrics": [
@@ -973,6 +1029,12 @@
       "title": "CISM Certified",
       "org": "ISACA",
       "node": "cert-cism"
+    },
+    {
+      "year": "2026",
+      "title": "3 integrations · U.S. OT BIA",
+      "org": "Tilray Brands",
+      "node": "tilray"
     }
   ],
   "graph": {
@@ -1068,10 +1130,17 @@
       },
       {
         "id": "ach-10ma",
-        "label": "10 M&A in 12mo",
+        "label": "13 acquisitions integrated",
         "type": "achievement",
         "value": 18,
-        "meta": "Contributed to Tilray Beverages' growth into the #4 U.S. craft brewer"
+        "meta": "10 in 12 months · 3 more in 2026"
+      },
+      {
+        "id": "ach-2026",
+        "label": "2026 integrations",
+        "type": "achievement",
+        "value": 16,
+        "meta": "BrewDog, Lyphe and HelloMD"
       },
       {
         "id": "ach-abinbev",
@@ -1281,7 +1350,7 @@
       },
       {
         "id": "ach-vm",
-        "label": "VM estate ~⅔ retired",
+        "label": "VM estate ~2/3 retired",
         "type": "achievement",
         "value": 14,
         "meta": "Legacy rationalization · six-figure annual OPEX reduction"
@@ -1291,21 +1360,21 @@
         "label": "Cloud consolidation",
         "type": "achievement",
         "value": 14,
-        "meta": "Phased Azure/AWS strategy · underway · OPEX target"
+        "meta": "Phased strategy · underway · OPEX target"
       },
       {
         "id": "ach-avd",
         "label": "IaC practice",
         "type": "achievement",
         "value": 14,
-        "meta": "Team owns the IaC (Bicep, AVD) · joint with network, infosec, cloud architecture"
+        "meta": "Team owns the IaC · joint with network, infosec, cloud architecture"
       },
       {
         "id": "ach-bia",
-        "label": "BIA & continuity",
+        "label": "U.S. brewery OT BIA",
         "type": "achievement",
-        "value": 14,
-        "meta": "Business impact analysis · continuity/DR core group"
+        "value": 18,
+        "meta": "NIST-based impact analysis · U.S. breweries"
       },
       {
         "id": "ach-gmp",
@@ -1319,7 +1388,7 @@
         "label": "CAF landing zones",
         "type": "achievement",
         "value": 14,
-        "meta": "Cloud Adoption Framework program · Meraki SD-WAN hub in Azure"
+        "meta": "Cloud Adoption Framework program · governed landing zones"
       }
     ],
     "edges": [
@@ -1674,6 +1743,18 @@
       {
         "from": "ach-gmp",
         "to": "skill-bcdr"
+      },
+      {
+        "from": "tilray",
+        "to": "ach-2026"
+      },
+      {
+        "from": "ach-2026",
+        "to": "skill-ma"
+      },
+      {
+        "from": "ach-bia",
+        "to": "skill-grc"
       }
     ]
   },
@@ -1803,7 +1884,7 @@
     ]
   },
   "footprint": {
-    "intro": "Cities across North America and Europe where I've delivered hands-on IT, infrastructure, and security work. Dense regions are grouped — hover a marker or a city to link the two.",
+    "intro": "Cities across North America and Europe where I've delivered hands-on IT, infrastructure and security work. Dense regions are grouped.",
     "maps": [
       {
         "id": "na",
@@ -2115,13 +2196,13 @@
     {
       "title": "Two companies, one secure platform",
       "body": "Acquisitions arrive with their own tenants, networks, identities and contracts. I lead the integration plan that brings them onto one governed platform quickly, without losing control of security or disrupting the business.",
-      "proof": "10 organizations integrated in 12 months",
+      "proof": "13 organizations integrated since 2023",
       "icon": "merge"
     },
     {
       "title": "An estate that costs more than it should",
-      "body": "Inherited platforms pile up. I build the case to retire what the business no longer needs, secure leadership support, and leave the team a simpler, cheaper environment to run.",
-      "proof": "VM estate ~⅔ smaller · six-figure annual OPEX saved",
+      "body": "Inherited platforms pile up. I build the case to retire what the business no longer needs, secure leadership support, and leave the team a simpler environment to run.",
+      "proof": "VM estate ~2/3 smaller · six-figure annual OPEX saved",
       "icon": "trim"
     },
     {
@@ -2132,8 +2213,8 @@
     },
     {
       "title": "Where continuity meets recovery",
-      "body": "Business continuity and technical recovery are usually planned by different people. I bring business stakeholders into business impact analysis and sit in the small core group convened where the two intersect.",
-      "proof": "Cross-functional BIAs",
+      "body": "Business continuity and technical recovery are usually planned by different people. I bring business stakeholders into the impact analysis, so both plans start from the same priorities.",
+      "proof": "NIST-based OT BIA, U.S. breweries",
       "icon": "pulse"
     }
   ],
@@ -2187,35 +2268,67 @@
   },
   "caseStudies": [
     {
+      "id": "ot-bia",
+      "diagram": "chain",
+      "title": "Assessing operational technology in U.S. breweries",
+      "status": "Delivered",
+      "statusKind": "done",
+      "when": "2026 · United States",
+      "summary": "A NIST-based impact analysis, so recovery priorities follow business impact rather than a server list.",
+      "problem": "Continuity plans and disaster-recovery plans often describe the same systems in different terms. In manufacturing, the systems that matter most are often the ones running production, not the ones in the data center.",
+      "constraints": "Live production, and accountability shared between business and IT leadership.",
+      "role": "Worked with business and operations stakeholders through the year to carry out the analysis.",
+      "team": "The infrastructure team maps technical dependencies and supports recovery planning.",
+      "decisions": [
+        "Start from business impact, not from the server list.",
+        "Frame risk with NIST SP 800-53 to measure progress and prioritize investment."
+      ],
+      "outcome": "The analysis is complete for the U.S. breweries and gives recovery planning a business basis. The findings stay internal.",
+      "metrics": [
+        {
+          "v": "U.S.",
+          "l": "breweries in scope"
+        },
+        {
+          "v": "OT",
+          "l": "operational technology"
+        },
+        {
+          "v": "SP 800-53",
+          "l": "NIST basis"
+        }
+      ]
+    },
+    {
       "id": "integration",
       "diagram": "converge",
       "title": "Integrating acquisitions onto one governed platform",
       "status": "Delivered",
       "statusKind": "done",
-      "when": "2023–2024",
-      "summary": "Ten acquired organizations brought onto one governed identity and network platform in twelve months.",
+      "when": "2023–2026",
+      "summary": "Thirteen acquired organizations integrated since 2023, ten of them inside twelve months.",
       "problem": "A run of acquisitions, including craft-brewing businesses acquired from Anheuser-Busch and Molson Coors, each arrived with its own identity tenant, email, network and support arrangements. The production sites had to keep running throughout.",
       "constraints": "Transition-service deadlines, live production facilities, public-company controls, and a lean team spread across two continents.",
       "role": "Led the infrastructure integration plan and sequencing, set the target state, and coordinated cutovers with the sellers' teams and the business.",
-      "team": "Engineers planned and executed the tenant, email, Meraki and Active Directory migrations and the facility cutovers.",
+      "team": "Engineers planned and executed the tenant, email, network and directory migrations and the facility cutovers.",
       "decisions": [
-        "One governed target (Entra ID / Microsoft 365) for every acquisition, so each integration followed a repeatable path.",
+        "One governed target platform for every acquisition, so each integration followed a repeatable path.",
         "Exit transition-service dependencies on the seller early.",
         "Plan facility takeovers around protecting production continuity through the ownership transfer."
       ],
-      "outcome": "10 organizations integrated within 12 months. Four production facilities taken over in 90 days, six Molson Coors migrations completed in 60 days, and six Entra tenant-to-tenant migrations that moved 900+ employees onto unified identity.",
+      "outcome": "10 organizations integrated within 12 months. Four production facilities taken over in 90 days, six Molson Coors migrations completed in 60 days, and six tenant-to-tenant migrations that moved 900+ employees onto unified identity. Three more followed in 2026: BrewDog, Lyphe and HelloMD.",
       "metrics": [
         {
+          "v": "13",
+          "l": "orgs since 2023"
+        },
+        {
           "v": "10",
-          "l": "orgs in 12 months"
+          "l": "of them in 12 months"
         },
         {
           "v": "900+",
           "l": "users on one identity"
-        },
-        {
-          "v": "4",
-          "l": "plants in 90 days"
         }
       ]
     },
@@ -2238,7 +2351,7 @@
       "outcome": "The virtual-machine estate is now roughly one-third of its earlier size. Separately, retiring legacy platforms delivered a six-figure reduction in annual operating expense, and further opportunities have been identified.",
       "metrics": [
         {
-          "v": "~⅔",
+          "v": "~2/3",
           "l": "VM estate retired"
         },
         {
@@ -2254,17 +2367,17 @@
       "status": "Underway",
       "statusKind": "run",
       "when": "In progress",
-      "summary": "A phased strategy to move an acquired multi-cloud estate into an enduring landing zone.",
-      "problem": "An acquired business runs a multi-cloud (Azure and AWS) environment with a substantial annual run rate and network dependencies of its own.",
-      "constraints": "Live applications, including ecommerce integrations; BGP and network dependencies; and the need to land workloads in an environment that will still make sense in five years.",
+      "summary": "A phased strategy to move an acquired cloud estate into an enduring landing zone.",
+      "problem": "An acquired business came with a cloud environment of its own, with separate running costs and dependencies.",
+      "constraints": "Live applications, network dependencies, and the need to land workloads in an environment that will still make sense in five years.",
       "role": "Developed the phased migration and consolidation strategy and defined the target operating environment.",
-      "team": "Engineers plan and execute the phases, including AWS-to-Azure application-stack moves and BGP cutovers.",
+      "team": "Engineers plan and execute the phases.",
       "decisions": [
-        "Land workloads in the governed Azure landing zones established through the CAF program, rather than migrating into a temporary state.",
+        "Land workloads in the governed landing zones established through the CAF program, rather than migrating into a temporary state.",
         "Move in phases, with cutovers sequenced around network and application dependencies.",
         "Judge success by the reduction in run rate, not by the number of workloads moved."
       ],
-      "outcome": "Underway. The strategy targets a substantial six-figure reduction in annual operating expense. That figure is an estimate and has not yet been realized.",
+      "outcome": "Underway. The strategy targets a six-figure reduction in annual operating expense. That figure is an estimate and has not yet been realized.",
       "metrics": [
         {
           "v": "Phased",
@@ -2310,41 +2423,13 @@
       ]
     },
     {
-      "id": "resilience",
-      "diagram": "chain",
-      "title": "Connecting business impact to technical recovery",
-      "status": "Ongoing",
-      "statusKind": "ongoing",
-      "when": "Shared responsibility",
-      "summary": "Business impact analysis as the common starting point for continuity and disaster recovery.",
-      "problem": "Continuity plans and disaster-recovery plans often describe the same systems in different terms, and different people own them.",
-      "constraints": "Accountability shared across business and IT leadership, and recovery priorities that have to reflect how the business actually makes and ships its products.",
-      "role": "Brought business stakeholders together to run business impact analyses. I'm a member of the small core leadership group called on where business continuity and technical recovery intersect.",
-      "team": "The infrastructure team maps technical dependencies and supports recovery planning.",
-      "decisions": [
-        "Start from business impact, not from the server list.",
-        "Frame infrastructure and production-environment risk with NIST SP 800-53 and SP 800-82 to measure progress and prioritize investment."
-      ],
-      "outcome": "Ongoing. Business impact analyses give continuity and recovery planning a shared, business-first starting point.",
-      "metrics": [
-        {
-          "v": "BIA",
-          "l": "business-first priorities"
-        },
-        {
-          "v": "800-53 · 800-82",
-          "l": "NIST framing"
-        }
-      ]
-    },
-    {
       "id": "iac",
       "diagram": "code",
       "title": "Repeatable cloud delivery as code",
       "status": "In delivery",
       "statusKind": "run",
       "when": "Current",
-      "summary": "My team owns the infrastructure as code; Azure Virtual Desktop is being delivered from Bicep templates.",
+      "summary": "My team owns the infrastructure as code; a virtual desktop platform is being delivered from templates.",
       "problem": "Virtual desktop platforms built by hand are hard to reproduce, review and audit.",
       "constraints": "Enterprise change control, identity and network integration, and four disciplines contributing to the same templates.",
       "role": "I run the team that owns and controls the infrastructure as code.",
@@ -2356,12 +2441,12 @@
       "outcome": "Deployment is in progress. It is a current example of the team's infrastructure-as-code practice.",
       "metrics": [
         {
-          "v": "Bicep",
-          "l": "declarative IaC"
+          "v": "IaC",
+          "l": "declarative templates"
         },
         {
-          "v": "AVD",
-          "l": "Azure Virtual Desktop"
+          "v": "4",
+          "l": "disciplines contributing"
         }
       ]
     }
@@ -2372,10 +2457,10 @@
       "title": "Architecture & transformation",
       "color": "#00e5ff",
       "evidence": [
-        "10 acquired organizations integrated in 12 months",
-        "Legacy rationalization: VM estate ~⅔ smaller, six-figure annual OPEX saved",
-        "CAF program: governed Azure landing zones, Meraki SD-WAN hub in Azure",
-        "Phased multi-cloud consolidation strategy (underway)",
+        "13 acquired organizations integrated since 2023",
+        "Legacy rationalization: VM estate ~2/3 smaller, six-figure annual OPEX saved",
+        "CAF program: governed cloud landing zones",
+        "Phased cloud consolidation (underway)",
         "ERP, network, tenant and application-stack migrations"
       ],
       "tools": [
@@ -2428,13 +2513,13 @@
       "title": "Resilience",
       "color": "#ff2e63",
       "evidence": [
-        "Cross-functional business impact analyses",
-        "Core group where continuity and DR intersect",
+        "NIST-based OT impact analysis, U.S. breweries (2026)",
+        "Business-continuity and disaster-recovery planning",
         "RPO/RTO attestations for GMP-scoped systems (in progress)",
         "160 staff moved remote in 48 hours (COVID-19)"
       ],
       "tools": [
-        "BIA",
+        "OT BIA",
         "BC/DR",
         "Hyper-V",
         "VMware",
@@ -2551,14 +2636,14 @@
       "sec:RS": "Ransomware and security incident response, end to end.",
       "grc:GV": "SOX ITGC ownership and GMP compliance work.",
       "grc:ID": "Control scoping and risk framing with NIST SP 800-53 / 800-82.",
-      "res:ID": "Business impact analysis with business stakeholders.",
-      "res:RC": "Continuity/DR core group; RPO/RTO attestations for GMP-scoped systems.",
+      "res:ID": "OT business impact analysis of the U.S. breweries.",
+      "res:RC": "Continuity and recovery planning; RPO/RTO attestations for GMP-scoped systems.",
       "arch:PR": "Governed landing zones from the CAF program."
     }
   },
   "focus": {
     "title": "Where I'm extending the practice",
-    "note": "Forward-looking interests and personal lab work, not employer programs.",
+    "note": "Forward-looking interests and personal lab work, separate from employer programs.",
     "items": [
       {
         "t": "Workload & agent identity",
@@ -2593,7 +2678,7 @@
     },
     {
       "tag": "CISM",
-      "text": "Business impact analysis and the continuity/recovery core group: risk framed in business terms with NIST SP 800-53 and 800-82."
+      "text": "An OT business impact analysis of U.S. breweries: risk framed in business terms with NIST SP 800-53."
     },
     {
       "tag": "CISSP",
@@ -2605,6 +2690,53 @@
     }
   ],
   "meta": {
-    "updated": "2026-09"
+    "updated": "2026-12"
+  },
+  "method": {
+    "title": "method :: what to recover first",
+    "intro": "A business impact analysis asks one question of every system: what else stops if this does? The answers set the recovery order. They also show where a second path earns its cost, such as paired switches, a standby controller, a second internet carrier or a backup route for remote support.",
+    "caption": "Illustrative. A generic production plant, not any employer's environment.",
+    "rows": [
+      {
+        "t": "plant network",
+        "v": 1,
+        "n": "Operators lose sight of the equipment and the lines can't coordinate.",
+        "p": "paired switches"
+      },
+      {
+        "t": "controllers (PLC)",
+        "v": 0.9,
+        "n": "The equipment stops, or falls back to manual.",
+        "p": "a standby controller"
+      },
+      {
+        "t": "utilities",
+        "v": 0.82,
+        "n": "No power, cooling or compressed air, so production stops.",
+        "p": "backup supply for the essentials"
+      },
+      {
+        "t": "production line",
+        "v": 0.7,
+        "n": "Output stops, and shipping runs out of stock after it."
+      },
+      {
+        "t": "shipping",
+        "v": 0.48,
+        "n": "Stock fills the warehouse until production has to pause."
+      },
+      {
+        "t": "internet",
+        "v": 0.4,
+        "n": "Local control keeps running, but orders and outside support wait.",
+        "p": "two carriers on separate paths"
+      },
+      {
+        "t": "remote access",
+        "v": 0.22,
+        "n": "Production keeps running, but support has to come on site.",
+        "p": "a second secured way in"
+      }
+    ]
   }
 }

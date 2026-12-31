@@ -3,11 +3,11 @@
    (problem · constraints · role · team · decisions · outcome) and an
    animated, illustrative SVG diagram that plays when scrolled into view:
 
-     converge — acquired orgs folding into one governed platform
+     converge — thirteen acquired orgs folding into one governed platform
      grid     — a scan retiring two-thirds of a VM estate
      migrate  — phased moves into a landing zone (some still queued)
      chain    — business process → dependency → recovery priority
-     code     — an illustrative Bicep template building AVD resources
+     code     — an illustrative template building virtual desktop resources
      validate — GMP systems moving through scope → ITGC → validation → RPO/RTO
 
    Diagrams are deliberately generic: no real names, counts or topology.
@@ -23,8 +23,8 @@
   /* ---------- converge ---------- */
   function converge() {
     const hub = { x: 318, y: 125 };
-    const orgs = Array.from({ length: 10 }, (_, i) => {
-      const a = (-62 + i * (124 / 9)) * Math.PI / 180;
+    const orgs = Array.from({ length: 13 }, (_, i) => {
+      const a = (-62 + i * (124 / 12)) * Math.PI / 180;
       return { x: 150 - Math.cos(a) * 120, y: 125 + Math.sin(a) * 108 };
     });
     const paths = orgs.map((o) => `M${o.x.toFixed(1)},${o.y.toFixed(1)} C${(o.x + 90).toFixed(1)},${o.y.toFixed(1)} ${hub.x - 90},${hub.y} ${hub.x - 30},${hub.y}`);
@@ -34,11 +34,11 @@
       <polygon class="dg-hub" points="${hex(hub.x, hub.y, 32)}"/>
       <text class="dg-label bright" x="${hub.x}" y="${hub.y - 2}" text-anchor="middle">ONE</text>
       <text class="dg-label bright" x="${hub.x}" y="${hub.y + 11}" text-anchor="middle">PLATFORM</text>
-      <text class="dg-label small" x="${hub.x}" y="${hub.y + 50}" text-anchor="middle">Entra ID · M365 · network</text>
-      <text class="dg-label small" x="8" y="14">acquired organizations ×10</text>
+      <text class="dg-label small" x="${hub.x}" y="${hub.y + 50}" text-anchor="middle">identity · email · network</text>
+      <text class="dg-label small" x="8" y="14">acquired organizations ×13</text>
       <g class="dg-packets"></g>`;
     return {
-      svg: SVG("0 0 400 250", "dg-converge", "Illustration: ten acquired organizations converging onto one governed platform", body),
+      svg: SVG("0 0 400 250", "dg-converge", "Illustration: thirteen acquired organizations converging onto one governed platform", body),
       play(svg) {
         svg.classList.add("play");
         if (M().reduce) return;
@@ -102,13 +102,13 @@
     const dest = [{ x: 262, y: 70 }, { x: 318, y: 70 }, { x: 262, y: 112 }];
     const body = `
       <rect class="dg-box" x="14" y="40" width="130" height="150" rx="10"/>
-      <text class="dg-label bright" x="22" y="56">acquired multi-cloud</text>
-      <text class="dg-label small" x="22" y="186">AWS · Azure</text>
+      <text class="dg-label bright" x="22" y="56">acquired cloud</text>
+      <text class="dg-label small" x="22" y="186">existing apps</text>
       <rect class="dg-zone" x="246" y="40" width="140" height="150" rx="10"/>
       <text class="dg-label bright" x="254" y="56">landing zone</text>
       <text class="dg-label small" x="254" y="182">enduring target</text>
       <path class="dg-route" d="M150,212 C200,230 250,230 300,196"/>
-      <text class="dg-label small" x="190" y="244">BGP cutover path</text>
+      <text class="dg-label small" x="190" y="244">network cutover</text>
       <text class="dg-label small" x="160" y="158">phase 1 ✓</text>
       <text class="dg-label small" x="160" y="174">phase 2 ⋯</text>
       <text class="dg-label small" x="160" y="190">phase 3 queued</text>
@@ -168,7 +168,7 @@
       ['cm', '// illustrative only, not production config'],
       [['kw', 'param '], ['id', 'location '], ['tx', 'string = resourceGroup().location']],
       [['kw', 'resource '], ['id', 'hostPool '], ['str', "'…/hostPools@…'"], ['tx', ' = {']],
-      [['tx', '  name: '], ['str', "'hp-avd-pooled'"]],
+      [['tx', '  name: '], ['str', "'hp-demo'"]],
       [['tx', "  properties: { hostPoolType: "], ['str', "'Pooled'"], ['tx', ' }']],
       [['tx', '}']],
       [['kw', 'resource '], ['id', 'appGroup '], ['str', "'…/applicationGroups@…'"], ['tx', ' = {…}']],
@@ -179,14 +179,14 @@
     const res = ["host pool", "app group", "workspace", "session hosts"];
     const body = `
       <rect x="6" y="8" width="258" height="232" rx="8" fill="#060b12" stroke="rgba(0,229,255,.2)"/>
-      <text class="dg-label small" x="16" y="24">avd.bicep</text>
+      <text class="dg-label small" x="16" y="24">desktop.bicep</text>
       <g class="dg-code">${L.map((l, i) => `<text class="dg-line" style="--i:${i}" x="16" y="${46 + i * 20}">${line(l)}</text>`).join("")}</g>
       <text class="dg-label small" x="280" y="24">deployed</text>
       ${res.map((r, i) => `<g class="dg-res" style="--i:${i}">
         <rect x="280" y="${40 + i * 48}" width="110" height="36" rx="6" fill="rgba(57,255,20,.07)" stroke="#39ff14"/>
         <text class="dg-label bright" x="335" y="${62 + i * 48}" text-anchor="middle">${r}</text></g>`).join("")}`;
     return {
-      svg: SVG("0 0 400 250", "dg-code-wrap", "Illustration: an infrastructure-as-code template creating Azure Virtual Desktop resources", body),
+      svg: SVG("0 0 400 250", "dg-code-wrap", "Illustration: an infrastructure-as-code template creating virtual desktop resources", body),
       play(svg) { svg.classList.add("play"); },
     };
   }
@@ -243,29 +243,35 @@
     host.innerHTML = cases.map((c, i) => {
       const dg = (DIAGRAMS[c.diagram] || chain)();
       built.push(dg);
+      // Each case is a native <details>: the row alone tells the story, opening it adds the evidence.
       return `
-      <article class="case reveal" id="case-${esc(c.id)}" data-idx="0${i + 1}" aria-labelledby="case-${esc(c.id)}-h">
-        <figure class="case-fig">${dg.svg}<figcaption>illustrative · not actual status</figcaption></figure>
-        <div class="case-body">
-          <div class="case-top"><span class="pill ${esc(c.statusKind)}">${esc(c.status)}</span><span class="case-when">${esc(c.when)}</span></div>
-          <h3 id="case-${esc(c.id)}-h">${esc(c.title)}</h3>
-          <p class="case-sum">${esc(c.summary)}</p>
-          <div class="case-metrics">${(c.metrics || []).map((m) => `<div class="cm"><span class="cm-v">${esc(m.v)}</span><span class="cm-l">${esc(m.l)}</span></div>`).join("")}</div>
-          <dl class="case-rows">
-            ${row("Problem", c.problem)}
-            ${row("My role", c.role)}
-            ${row("Outcome", c.outcome, "outcome")}
-          </dl>
-          <details>
-            <summary>full case file: constraints · team · decisions</summary>
+      <details class="fold reveal" id="case-${esc(c.id)}"${i === 0 ? " open" : ""}>
+        <summary>
+          <span class="f-n" aria-hidden="true">0${i + 1}</span>
+          <span class="f-main"><span class="f-t" role="heading" aria-level="3">${esc(c.title)}</span><span class="f-s">${esc(c.summary)}</span></span>
+          <span class="pill ${esc(c.statusKind)}">${esc(c.status)}</span>
+        </summary>
+        <div class="case">
+          <figure class="case-fig">${dg.svg}<figcaption>illustrative · not actual status</figcaption></figure>
+          <div class="case-body">
+            <div class="case-metrics">${(c.metrics || []).map((m) => `<div class="cm"><span class="cm-v">${esc(m.v)}</span><span class="cm-l">${esc(m.l)}</span></div>`).join("")}</div>
             <dl class="case-rows">
-              ${row("Constraints", c.constraints)}
-              ${row("The team", c.team)}
-              ${row("Decisions", c.decisions)}
+              ${row("When", c.when)}
+              ${row("Problem", c.problem)}
+              ${row("My role", c.role)}
+              ${row("Outcome", c.outcome, "outcome")}
             </dl>
-          </details>
+            <details class="more">
+              <summary>constraints · team · decisions</summary>
+              <dl class="case-rows">
+                ${row("Constraints", c.constraints)}
+                ${row("The team", c.team)}
+                ${row("Decisions", c.decisions)}
+              </dl>
+            </details>
+          </div>
         </div>
-      </article>`;
+      </details>`;
     }).join("");
 
     host.querySelectorAll(".case").forEach((el, i) => {
