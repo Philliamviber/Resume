@@ -39,6 +39,7 @@ version any time and remove the flag.
   (`40.77,-73.02`) baked into the tagline row. The coordinate text was erased to transparent (the
   "BLUE/POINT BREWING CO." wordmark is otherwise unaltered).
 - **Atwater Brewery is intentionally excluded.**
+- **Waterloo and Laker are not on the wall.** The Carlsberg Canada purchase is announced, not closed; add them after it closes.
 - **`humbleseed` and `liquidlove` are intentionally excluded** — hemp/wellness marks that
   reintroduce the vertical kept off the site.
 - `acquiredVia` accepts `"anheuser-busch"` or `"molson-coors"` and renders a small provenance badge;

@@ -397,5 +397,7 @@ h3 {
   .caps,
   .plain li { break-inside: avoid; page-break-inside: avoid; }
   .role ul > li:first-child { break-before: avoid; page-break-before: avoid; }
+  /* The current role fills page 1; earlier roles start together on page 2. */
+  .role:nth-of-type(2) { break-before: page; page-break-before: always; margin-top: 0; }
   p, li { orphans: 2; widows: 2; }
 }

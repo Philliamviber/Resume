@@ -1,21 +1,15 @@
 /* =============================================================
-   estate.js — Integration Portfolio. Renders the brand-logo wall,
-   public headline stats, and the two acquisition-integration callout
-   cards from data.estate (intro, summary, brands, transitions) in
-   resume-data.json. Update that file → the section re-renders.
+   estate.js — Integration Portfolio. Renders the deal timeline, public
+   headline stats and the brand wall from data.estate (intro, summary,
+   transitions, brands) in resume-data.json.
 
-   Replaces the former SVG world map: facility coordinates and internal
-   operational notes were dropped so the section shows only publicly
-   verifiable brand associations. Dependency-free, fully offline.
+   Publicly announced deals only. A deal that has not closed is marked
+   "announced" and is never counted as integrated.
    ============================================================= */
 
 (function () {
-  // Human label for the optional "acquired via" provenance badge.
-  function viaLabel(via) {
-    if (via === "anheuser-busch") return "via Anheuser-Busch";
-    if (via === "molson-coors") return "via Molson Coors";
-    return "";
-  }
+  const esc = (t) => String(t == null ? "" : t)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
   document.addEventListener("resume:ready", (ev) => {
     const estate = ev.detail.estate;
@@ -24,62 +18,36 @@
     const intro = document.getElementById("estate-intro");
     if (intro) intro.textContent = estate.intro;
 
-    // Headline stat chips (reuses the .es-chip styling).
+    // Deal timeline: one node per seller or acquired company, oldest first.
+    const line = document.getElementById("estate-transitions");
+    if (line && estate.transitions) {
+      line.innerHTML = estate.transitions.map((t) => `
+        <li class="deal ${esc(t.statusKind)}">
+          <span class="d-year">${esc(t.year)}</span>
+          <span class="d-name">${esc(t.partner)}</span>
+          <span class="d-text">${esc(t.text)}</span>
+          <span class="pill ${esc(t.statusKind)}">${esc(t.status)}</span>
+        </li>`).join("");
+    }
+
     const sum = document.getElementById("estate-summary");
     if (sum && estate.summary) {
       sum.innerHTML = estate.summary.map((s) => `
-        <div class="es-chip">
-          <span class="es-val">${s.value}</span>
-          <span class="es-lbl">${s.label}</span>
-        </div>`).join("");
+        <div class="es-chip"><span class="es-val">${esc(s.value)}</span><span class="es-lbl">${esc(s.label)}</span></div>`).join("");
     }
 
-    // Brand logo wall. Each tile renders the logo with a graceful text
-    // fallback (the caption) if the asset is missing — so the section
-    // works before the press-kit art is dropped into assets/brands/.
+    // Brand wall: uniform logo tiles; brands without press-kit art (or with a
+    // logo that fails to load) fall back to a text tile.
     const wall = document.getElementById("brand-wall");
     if (wall && estate.brands) {
-      wall.innerHTML = estate.brands.map((b) => {
-        const label = b.badge || viaLabel(b.acquiredVia);
-        const via = label ? `<span class="bt-badge">${label}</span>` : "";
-        // White-knockout marks would vanish on the light card; flag them so
-        // CSS recolors them to dark ink.
-        const knockout = b.knockout ? " is-knockout" : "";
-        // Brands without press-kit art render as a clean text tile.
-        if (!b.logo) {
-          return `
-        <figure class="brand-tile logo-missing" role="listitem">
-          <figcaption class="bt-name">${b.name}</figcaption>
-          ${via}
-        </figure>`;
-        }
-        return `
-        <figure class="brand-tile${knockout}" role="listitem">
-          <div class="bt-logo">
-            <img src="${b.logo}" alt="${b.name} logo" loading="lazy" decoding="async">
-          </div>
-          <figcaption class="bt-name">${b.name}</figcaption>
-          ${via}
-        </figure>`;
-      }).join("");
-
-      // If a logo file 404s, flag the tile so CSS shows a clean text chip.
-      wall.querySelectorAll(".brand-tile img").forEach((img) => {
-        img.addEventListener("error", () => {
-          const tile = img.closest(".brand-tile");
-          if (tile) tile.classList.add("logo-missing");
-        });
-      });
-    }
-
-    // Acquisition-integration callout cards.
-    const tr = document.getElementById("estate-transitions");
-    if (tr && estate.transitions) {
-      tr.innerHTML = estate.transitions.map((t) => `
-        <div class="transition-card">
-          <div class="tc-partner">${t.partner}</div>
-          <p class="tc-text">${t.text}</p>
+      wall.innerHTML = estate.brands.map((b) => `
+        <div class="brand-tile${b.knockout ? " is-knockout" : ""}${b.logo ? "" : " logo-missing"}" role="listitem" title="${esc(b.name)}">
+          ${b.logo ? `<img src="${esc(b.logo)}" alt="${esc(b.name)}" loading="lazy" decoding="async">` : ""}
+          <span class="bt-name">${esc(b.name)}</span>
         </div>`).join("");
+      wall.querySelectorAll("img").forEach((img) => {
+        img.addEventListener("error", () => { img.closest(".brand-tile").classList.add("logo-missing"); img.remove(); });
+      });
     }
   });
 })();

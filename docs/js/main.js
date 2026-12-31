@@ -187,8 +187,6 @@ function renderExperience(data) {
     if (!b) return "";
     return `
       <div class="brief">
-        <div class="brief-kicker">&#9656; engagement brief</div>
-        <p class="brief-headline">${b.headline}</p>
         ${metrics(b.metrics)}
         <div class="sao">
           <div class="sao-step sit">
@@ -210,23 +208,27 @@ function renderExperience(data) {
       </div>`;
   }
 
+  // One fold per role: the closed row carries company, title, dates and headline.
+  // The current role opens by default; its long list of wins stays one click away.
   host.innerHTML = data.experience.map((x, xi) => `
-    <article class="exp-card">
-      <div class="exp-head">
-        <div>
-          <h3>${x.company}</h3>
-          <span class="exp-role">${x.role}</span> &middot;
-          <span class="exp-when">${x.location}</span>
-        </div>
-        <span class="exp-when">${x.tenure}</span>
+    <details class="fold exp-fold reveal" id="exp-${x.id}"${xi === 0 ? " open" : ""}>
+      <summary>
+        <span class="f-main">
+          <span class="f-t" role="heading" aria-level="3">${x.company}</span>
+          <span class="f-role">${x.role} &middot; ${x.location}</span>
+          ${x.brief ? `<span class="f-s">${x.brief.headline}</span>` : ""}
+        </span>
+        <span class="f-when">${x.tenure}</span>
+      </summary>
+      <div class="exp-body">
+        ${x.summary ? `<p class="exp-scope"><b>scope</b>${x.summary}</p>` : ""}
+        ${brief(x.brief)}
+        <details class="more"${xi === 0 ? "" : " open"}>
+          <summary>${x.achievements.length} detailed wins, each with its business impact</summary>
+          <ul class="ach-list">${x.achievements.map((a, ai) => achievement(a, `${xi}-${ai}`)).join("")}</ul>
+        </details>
       </div>
-      ${x.summary ? `<p class="exp-scope"><b>scope</b>${x.summary}</p>` : ""}
-      ${brief(x.brief)}
-      <div class="exp-detail">
-        <div class="exp-detail-label">Detailed wins &mdash; hover or tap any line for its business impact</div>
-        <ul class="ach-list">${x.achievements.map((a, ai) => achievement(a, `${xi}-${ai}`)).join("")}</ul>
-      </div>
-    </article>`).join("");
+    </details>`).join("");
 }
 
 /* Personal travel slideshow: a self-contained carousel built from

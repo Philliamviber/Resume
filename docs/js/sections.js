@@ -1,8 +1,8 @@
 /* =============================================================
    sections.js — renders the narrative sections from resume-data.json:
-   problems, leadership loop + principles, capability pillars, the
+   2026 in review, problems, leadership loop + principles, capability pillars, the
    NIST CSF 2.0 practice matrix, stack groups, credential mapping,
-   forward-looking focus, education note, and GitHub repo cards.
+   forward-looking focus, education note, and engineering practice.
    ============================================================= */
 
 (function () {
@@ -109,6 +109,31 @@
       </article>`).join("");
   }
 
+  /* ---- Method: a generic plant ranked by impact. Deliberately not an employer's environment. ---- */
+  function method(d) {
+    const host = document.getElementById("method"), m = d.method;
+    if (!host || !m) return;
+    host.innerHTML = `
+      <div class="rank-text"><h3>${esc(m.title)}</h3><p>${esc(m.intro)}</p></div>
+      <div class="rank">
+        <p class="rank-h">impact if it stops <span>pick one</span></p>
+        <ul>${m.rows.map((r, i) => `<li><button type="button" data-i="${i}" aria-pressed="false">
+          <span>${esc(r.t)}</span><span class="rank-track"><span class="rank-bar" style="--v:${Number(r.v)};--i:${i}"></span></span></button></li>`).join("")}</ul>
+        <p class="rank-note" aria-live="polite"></p>
+        <p class="rank-cap">${esc(m.caption)}</p>
+      </div>`;
+    const buttons = [...host.querySelectorAll("button")], note = host.querySelector(".rank-note");
+    const pick = (i) => {
+      const r = m.rows[i];
+      buttons.forEach((b, n) => b.setAttribute("aria-pressed", String(n === i)));
+      note.innerHTML = `${esc(r.n)}${r.p ? ` <strong>Common safeguard:</strong> ${esc(r.p)}.` : ""}`;
+    };
+    buttons.forEach((b, i) => b.addEventListener("click", () => pick(i)));
+    pick(0);
+    if (window.MOTION && window.MOTION.onView) window.MOTION.onView(host, () => host.classList.add("play"), 0.3);
+    else host.classList.add("play");
+  }
+
   /* ---- NIST CSF 2.0 practice matrix ---- */
   function csf(d) {
     const host = document.getElementById("csf");
@@ -176,29 +201,61 @@
       `<b>${esc(e.program)}</b>, ${esc(e.school)} (${esc(e.location)})`).join(" · ") + ".";
   }
 
-  /* ---- GitHub: grouped repo cards (this section previously never rendered) ---- */
-  function repos(d) {
-    const G = d.github;
-    const host = document.getElementById("repos-groups");
-    if (!host || !G) return;
-    const intro = document.getElementById("repos-intro");
-    if (intro) intro.textContent = G.intro;
-    host.innerHTML = G.groups.map((g) => `
-      <div class="repo-group">
-        <h3>// ${esc(g.name)}</h3>
-        <div class="repo-grid">${g.repos.map((r) => `
-          <a class="repo reveal${r.flagship ? " flagship" : ""}" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">
-            ${r.flagship ? '<span class="r-flag">FLAGSHIP</span>' : ""}
-            <div class="r-head"><span class="r-name">${esc(r.name)}</span><span class="r-lang">${esc(r.lang)}</span></div>
-            <p class="r-blurb">${esc(r.blurb)}</p>
-            <p class="r-why">${esc(r.why)}</p>
-          </a>`).join("")}</div>
-      </div>`).join("");
+  /* ---- 2026 in review: one feature, the year's integrations, what's next ---- */
+  function year(d) {
+    const Y = d.year;
+    const host = document.getElementById("year-grid");
+    if (!host || !Y) return;
+    const h = document.getElementById("year-h"), intro = document.getElementById("year-intro");
+    if (h) h.textContent = Y.title;
+    if (intro) intro.textContent = Y.intro;
+    const pill = (x) => `<span class="pill ${esc(x.statusKind)}">${esc(x.status)}</span>`;
+    const F = Y.feature, I = Y.integrations, N = Y.next;
+    host.innerHTML = `
+      <article class="yr yr-feature reveal">
+        <div class="yr-top">${pill(F)}<span class="yr-tag">${esc(F.tag)}</span></div>
+        <h3>${esc(F.title)}</h3>
+        <p>${esc(F.body)}</p>
+        <dl class="yr-points">${F.points.map((p) => `<div><dt>${esc(p.k)}</dt><dd>${esc(p.v)}</dd></div>`).join("")}</dl>
+        <a class="yr-link" href="${esc(F.link.href)}">${esc(F.link.label)} →</a>
+      </article>
+      <article class="yr yr-deals reveal">
+        <div class="yr-top">${pill(I)}</div>
+        <h3>${esc(I.title)}</h3>
+        <ul class="yr-list">${I.items.map((x) => `
+          <li><b>${esc(x.name)}</b><span>${esc(x.what)}</span><em>${esc(x.where)}</em></li>`).join("")}</ul>
+        <p class="yr-note">${esc(I.note)}</p>
+      </article>
+      <article class="yr yr-next reveal">
+        <div class="yr-top">${pill(N)}</div>
+        <h3>${esc(N.title)}</h3>
+        <ul class="yr-when">${N.items.map((x) => `<li><b>${esc(x.when)}</b><span>${esc(x.text)}</span></li>`).join("")}</ul>
+        <a class="yr-link" href="${esc(N.source.href)}" target="_blank" rel="noopener noreferrer">${esc(N.source.label)} ↗</a>
+      </article>`;
+  }
+
+  /* ---- Engineering practice: deliberately small. Counts, habits, one screenshot. ---- */
+  function practice(d) {
+    const P = d.practice;
+    const host = document.getElementById("practice-body");
+    if (!host || !P) return;
+    const intro = document.getElementById("practice-intro");
+    if (intro) intro.textContent = P.intro;
+    host.innerHTML = `
+      <div>
+        <ul class="pr-stats">${P.stats.map((s) => `<li><b>${esc(s.v)}</b><span>${esc(s.l)}</span></li>`).join("")}</ul>
+        <ul class="pr-list">${P.practices.map((p) => `<li><b>${esc(p.t)}</b><span>${esc(p.b)}</span></li>`).join("")}</ul>
+        <p class="pr-links">On GitHub: ${P.links.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join(" · ")}<br>Counts as of ${esc(P.asOf)}.</p>
+      </div>
+      <figure class="pr-shot">
+        <img src="${esc(P.shot.src)}" alt="${esc(P.shot.alt)}" width="${P.shot.width}" height="${P.shot.height}" loading="lazy" decoding="async">
+        <figcaption>${esc(P.shot.caption)}</figcaption>
+      </figure>`;
   }
 
   document.addEventListener("resume:ready", (ev) => {
     const d = ev.detail;
-    problems(d); leadership(d); capabilities(d); csf(d); stack(d);
-    certMap(d); focus(d); education(d); repos(d);
+    year(d); problems(d); leadership(d); capabilities(d); method(d); csf(d); stack(d);
+    certMap(d); focus(d); education(d); practice(d);
   });
 })();

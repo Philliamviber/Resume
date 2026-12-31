@@ -8,7 +8,7 @@ A menu of **marketable, cyber-themed visual concepts** for this portfolio. The s
 
 ---
 
-## ⭐ Built now (live on the site, v3)
+## ⭐ Built now (v4)
 
 | # | Concept | Library | Why it sells |
 |---|---------|---------|--------------|
@@ -17,17 +17,23 @@ A menu of **marketable, cyber-themed visual concepts** for this portfolio. The s
 | 3 | **Status ticker** — SOC-style marquee of outcomes | CSS | Scannable proof, pauses on hover |
 | 4 | **Decrypt text** — hero role cycling + section headings resolve from glyphs | Vanilla JS | Kinetic "graphic text", screen-reader safe |
 | 5 | **Statement typography** — the hook as large gradient-highlighted type with a scan sweep | CSS | The thesis in one glance |
-| 6 | **Case-file diagrams** — converge (M&A), VM-grid retirement scan, phased migration, BIA→recovery chain, Bicep build | SVG + SMIL/CSS | Shows the mechanism of each case, animated on scroll |
+| 6 | **Case-file diagrams** — converge (M&A), BIA→recovery chain, VM-grid retirement scan, phased migration, GMP validation, Bicep build | SVG + SMIL/CSS | Shows the mechanism of each case, animated on scroll |
 | 7 | **Delivery loop** — interactive ring showing who owns each step (engineers / shared / me) | SVG | Makes the leadership model visible |
 | 8 | **NIST CSF 2.0 practice matrix** — capability areas × Govern…Recover | CSS grid | Blue-team fluency; explicitly "practice, not compliance" |
 | 9 | **Career graph** — roles → outcomes → capabilities → credentials | vis-network | The BloodHound-style signature piece |
 | 10 | **Skill radar** — 8 self-assessed domains | Chart.js | One-glance profile |
 | 11 | **Impact counters + profile facts** | Vanilla JS | Numbers-first, delivered outcomes only |
-| 12 | **Timeline rail + experience cards** with hover-to-reveal business impact | Vanilla | Narrative spine + the "so what" |
-| 13 | **Integration portfolio brand wall** | Vanilla | Tangible proof of M&A scope |
+| 12 | **Timeline rail + fold-open roles** with hover-to-reveal business impact | Vanilla | Narrative spine + the "so what" |
+| 13 | **Integration deal timeline + compact brand wall** | Vanilla | Tangible proof of M&A scope |
 | 14 | **Credential wall + Credly embeds** | Credly | Independently verifiable |
 | 15 | **Field Footprint maps** | SVG (d3-geo at build time) | Geographic reach |
 | 16 | **Printable résumé + PDF** | Print CSS + Chromium | Recruiters still need a document |
+| 17 | **2026 in review panel** — one feature, the year's integrations, what is announced next | CSS grid | The newest work is the first thing read |
+| 18 | **Fold-open case files and roles** — native `<details>`, first one open | HTML/CSS | The whole record scans in one screen; depth is one click away |
+| 19 | **Engineering practice note** — repo counts, four habits, one screenshot | CSS grid | Shows discipline without turning the page into a lab showcase |
+| 20 | **Impact ranking** — a generic production plant, one row per system, click for what stops | HTML/CSS | Explains the method without showing anyone's environment |
+
+Changed in v4: repository cards replaced by the short practice note; problem cards moved into the leadership section; profile facts moved under credentials.
 
 Retired in v3: proficiency heatmap (duplicated the radar) and tech word cloud (replaced by grouped, ATS-legible stack chips).
 

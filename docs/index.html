@@ -12,7 +12,7 @@
   <meta name="color-scheme" content="dark" />
   <meta name="theme-color" content="#05080d" />
   <meta property="og:title" content="Philip Stiber · CISSP, CISM — Infrastructure &amp; Security Leadership" />
-  <meta property="og:description" content="Acquisition integration, legacy rationalization, SOX ITGC ownership and resilience, led through a team that owns its delivery." />
+  <meta property="og:description" content="13 acquisitions integrated, operational technology assessed in U.S. breweries, and SOX ITGC ownership, led through a team that owns its delivery." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://philliamviber.github.io/Resume/" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
@@ -21,6 +21,7 @@
   <link rel="stylesheet" href="css/fonts.css" />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/motion.css" />
+  <link rel="stylesheet" href="css/layout.css" />
 </head>
 <body>
 
@@ -70,16 +71,14 @@
       <span class="nav-toggle-bars" aria-hidden="true"></span><span class="nav-toggle-label">menu</span>
     </button>
     <div class="nav-links" id="nav-links">
-      <a class="navlink" href="#about">profile</a>
+      <a class="navlink" href="#year">2026</a>
       <a class="navlink" href="#work">work</a>
-      <a class="navlink" href="#approach">approach</a>
-      <a class="navlink" href="#capabilities">capabilities</a>
-      <a class="navlink" href="#graph-section">graph</a>
+      <a class="navlink" href="#estate">integrations</a>
       <a class="navlink" href="#experience">experience</a>
+      <a class="navlink" href="#approach">leadership</a>
+      <a class="navlink" href="#capabilities">capabilities</a>
       <a class="navlink" href="#certs">credentials</a>
-      <a class="navlink" href="#map">footprint</a>
-      <a class="navlink" href="#repos">code</a>
-      <a class="navlink" href="#travel">travel</a>
+      <a class="navlink" href="#practice">practice</a>
       <a class="navlink nav-cta" href="resume.html">résumé ↓</a>
     </div>
   </nav>
@@ -155,30 +154,23 @@
   </div>
 
   <main id="main">
-    <!-- ============================ PROFILE: STATEMENT + PROBLEMS ============================ -->
-    <section id="about" aria-labelledby="about-h">
+    <!-- ============================ NUMBERS ============================ -->
+    <section id="impact" class="strip" aria-label="By the numbers">
       <div class="wrap">
-        <blockquote class="statement" id="statement"><!-- hook injected --></blockquote>
-
-        <div class="section-head">
-          <div class="kicker">// 01 · profile</div>
-          <h2 id="about-h" data-scramble>What I'm Brought In to Solve</h2>
-          <p id="about-tagline"></p>
-        </div>
-        <div class="problem-grid" id="problem-grid"><!-- problem cards injected by sections.js --></div>
+        <div class="impact-grid" id="impact-grid"><!-- stat cards injected by main.js --></div>
       </div>
     </section>
 
-    <!-- ============================ NUMBERS ============================ -->
-    <section id="impact" aria-labelledby="impact-h">
+    <!-- ============================ 2026 IN REVIEW ============================ -->
+    <section id="year" aria-labelledby="year-h">
       <div class="wrap">
+        <blockquote class="statement" id="statement"><!-- hook injected --></blockquote>
         <div class="section-head">
-          <div class="kicker">// 02 · telemetry</div>
-          <h2 id="impact-h" data-scramble>By the Numbers</h2>
-          <p>Delivered outcomes only. Work still underway is labelled as such throughout the site.</p>
+          <div class="kicker">01 · this year</div>
+          <h2 id="year-h" data-scramble>2026 in Review</h2>
+          <p id="year-intro"></p>
         </div>
-        <div class="impact-grid" id="impact-grid"><!-- stat cards injected by main.js --></div>
-        <div class="rare-grid" id="rare-grid"><!-- profile facts injected by main.js --></div>
+        <div class="year-grid" id="year-grid"><!-- injected by sections.js --></div>
       </div>
     </section>
 
@@ -186,14 +178,9 @@
     <section id="work" aria-labelledby="work-h">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">// 03 · case files</div>
+          <div class="kicker">02 · case files</div>
           <h2 id="work-h" data-scramble>Selected Work</h2>
-          <p>Six pieces of work: the business problem, the constraints, what I did, what the team did, and where each one stands. Counterparties, figures and architecture are generalized on purpose.</p>
-        </div>
-        <div class="status-legend" aria-hidden="true">
-          <span class="sl"><span class="pill done">delivered</span></span>
-          <span class="sl"><span class="pill run">underway</span></span>
-          <span class="sl"><span class="pill ongoing">ongoing</span></span>
+          <p>Six pieces of work and where each one stands. Open a row for the problem, my role, the decisions and the outcome. Figures and architecture are generalized on purpose.</p>
         </div>
         <div id="case-list"><!-- case studies injected by cases.js --></div>
       </div>
@@ -203,24 +190,40 @@
     <section id="estate" aria-labelledby="estate-h">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">// 03b · integration portfolio</div>
+          <div class="kicker">03 · acquisitions</div>
           <h2 id="estate-h" data-scramble>Integration Portfolio</h2>
           <p id="estate-intro"></p>
         </div>
+        <ol class="deal-line" id="estate-transitions" aria-label="Acquisitions by year"></ol>
         <div class="estate-summary" id="estate-summary"></div>
-        <div class="brand-wall" id="brand-wall" role="list" aria-label="Brands integrated 2023–2026"></div>
-        <div class="estate-transitions" id="estate-transitions"></div>
+        <div class="brand-wall" id="brand-wall" role="list" aria-label="Beverage brands in the portfolio"></div>
       </div>
     </section>
 
-    <!-- ============================ LEADERSHIP APPROACH ============================ -->
+    <!-- ============================ EXPERIENCE ============================ -->
+    <section id="experience" aria-labelledby="exp-h">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">04 · career</div>
+          <h2 id="exp-h" data-scramble>Experience</h2>
+          <p>Open a role for the full brief. Hover, tap or tab to any win to see the business reason behind it.</p>
+        </div>
+        <ol class="rail" id="rail" aria-label="Career timeline"><!-- timeline rail injected by main.js --></ol>
+        <div id="exp-list"><!-- experience cards injected by main.js --></div>
+      </div>
+    </section>
+
+    <!-- ============================ PROBLEMS + LEADERSHIP ============================ -->
     <section id="approach" aria-labelledby="approach-h">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">// 04 · operating model</div>
-          <h2 id="approach-h" data-scramble>Leadership Approach</h2>
-          <p id="approach-intro"></p>
+          <div class="kicker">05 · operating model</div>
+          <h2 id="approach-h" data-scramble>What I'm Brought In to Solve</h2>
+          <p id="about-tagline"></p>
         </div>
+        <div class="problem-grid" id="problem-grid"><!-- problem cards injected by sections.js --></div>
+        <h3 class="sub-h">How the team delivers</h3>
+        <p class="sub-p" id="approach-intro"></p>
         <div class="approach-grid">
           <figure class="loop-fig" id="loop-fig" aria-label="The team's delivery loop"><!-- loop diagram injected by sections.js --></figure>
           <div class="principles" id="principles"><!-- principles injected --></div>
@@ -232,7 +235,7 @@
     <section id="capabilities" aria-labelledby="cap-h">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">// 05 · capability profile</div>
+          <div class="kicker">06 · capability profile</div>
           <h2 id="cap-h" data-scramble>Capabilities</h2>
           <p>Five capability areas, each backed by specific work, then mapped two ways: against the NIST Cybersecurity Framework 2.0 and as a self-assessed radar.</p>
         </div>
@@ -251,8 +254,10 @@
           </div>
         </div>
 
+        <div class="panel method-panel" id="method"><!-- generic impact ranking injected by sections.js --></div>
+
         <div class="panel stack-panel">
-          <h3>stack :: platforms &amp; tooling in rotation</h3>
+          <h3>stack :: platforms &amp; tools I've worked with</h3>
           <div class="stack-groups" id="stack-groups"></div>
         </div>
       </div>
@@ -262,7 +267,7 @@
     <section id="graph-section" aria-labelledby="graph-h">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">// 06 · relationship map</div>
+          <div class="kicker">07 · relationship map</div>
           <h2 id="graph-h" data-scramble>Career Graph</h2>
           <p>A BloodHound-style map of how roles, outcomes, capabilities and credentials connect. Drag nodes, scroll to zoom, click for detail, or filter by type.</p>
         </div>
@@ -284,24 +289,11 @@
       </div>
     </section>
 
-    <!-- ============================ EXPERIENCE ============================ -->
-    <section id="experience" aria-labelledby="exp-h">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="kicker">// 07 · engagement log</div>
-          <h2 id="exp-h" data-scramble>Experience</h2>
-          <p><strong>Hover, tap or tab to any achievement</strong> to see the business objective behind it.</p>
-        </div>
-        <ol class="rail" id="rail" aria-label="Career timeline"><!-- timeline rail injected by main.js --></ol>
-        <div id="exp-list"><!-- experience cards injected by main.js --></div>
-      </div>
-    </section>
-
     <!-- ============================ CREDENTIALS ============================ -->
     <section id="certs" aria-labelledby="certs-h">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">// 08 · verified credentials</div>
+          <div class="kicker">08 · verified credentials</div>
           <h2 id="certs-h" data-scramble>Credentials &amp; Direction</h2>
           <p>CISSP covers security architecture and engineering; CISM covers running the program and managing its risk. Both are independently verifiable on Credly.</p>
         </div>
@@ -343,7 +335,21 @@
 
         <div class="focus" id="focus"><!-- forward-looking focus injected by sections.js --></div>
 
+        <div class="rare-grid" id="rare-grid"><!-- profile facts injected by main.js --></div>
+
         <p class="edu-note" id="edu-note"></p>
+      </div>
+    </section>
+
+    <!-- ============================ ENGINEERING PRACTICE ============================ -->
+    <section id="practice" aria-labelledby="practice-h">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="kicker">09 · personal lab</div>
+          <h2 id="practice-h" data-scramble>Engineering Practice</h2>
+          <p id="practice-intro"></p>
+        </div>
+        <div class="practice" id="practice-body"><!-- injected by sections.js --></div>
       </div>
     </section>
 
@@ -351,38 +357,25 @@
     <section id="map" aria-labelledby="map-h">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">// 09 · field footprint</div>
+          <div class="kicker">10 · field footprint</div>
           <h2 id="map-h" data-scramble>Field Footprint</h2>
           <p id="map-intro"></p>
         </div>
-        <div class="map-layout">
-          <div class="map-figures">
-            <figure class="map-figure" data-map="na">
-              <figcaption class="map-cap">North America</figcaption>
-              <div class="map-host" id="map-host-na"></div>
-            </figure>
-            <figure class="map-figure map-figure--eu" data-map="eu">
-              <figcaption class="map-cap">Europe</figcaption>
-              <div class="map-host" id="map-host-eu"></div>
-            </figure>
-          </div>
+        <div class="map-figures">
+          <figure class="map-figure" data-map="na">
+            <figcaption class="map-cap">North America</figcaption>
+            <div class="map-host" id="map-host-na"></div>
+          </figure>
+          <figure class="map-figure" data-map="eu">
+            <figcaption class="map-cap">Europe</figcaption>
+            <div class="map-host" id="map-host-eu"></div>
+          </figure>
+        </div>
+        <p class="map-readout" id="map-readout" aria-live="polite">› Hover or focus a marker to see its cities.</p>
+        <details class="more">
+          <summary>full city list</summary>
           <div class="map-list" id="map-list" aria-label="Regions and cities"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============================ GITHUB REPOS ============================ -->
-    <section id="repos" aria-labelledby="repos-h">
-      <div class="wrap">
-        <div class="section-head">
-          <div class="kicker">// 10 · personal lab</div>
-          <h2 id="repos-h" data-scramble>On GitHub</h2>
-          <p id="repos-intro"></p>
-        </div>
-        <div id="repos-groups"></div>
-        <div class="repos-cta">
-          <a class="btn" href="https://github.com/Philliamviber" target="_blank" rel="noopener noreferrer">&#9656; view full github profile</a>
-        </div>
+        </details>
       </div>
     </section>
 
@@ -390,7 +383,7 @@
     <section id="travel" aria-labelledby="travel-h">
       <div class="wrap">
         <div class="section-head">
-          <div class="kicker">// 11 · off the clock</div>
+          <div class="kicker">11 · off the clock</div>
           <h2 id="travel-h" data-scramble>Personal Travel Ventures</h2>
           <p id="travel-sub"></p>
         </div>
@@ -436,6 +429,7 @@
   <script src="js/radar.js"></script>
   <script src="js/estate.js"></script>
   <script src="js/map.js"></script>
+  <script src="js/layout.js"></script>
 
   <!-- Credly badge embeds (the only third-party script) -->
   <script async src="https://cdn.credly.com/assets/utilities/embed.js"></script>
